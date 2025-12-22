@@ -1,0 +1,38 @@
+[
+{
+  "directory": "E:/file/C/group-assignment/build",
+  "command": "D:\\mingw64\\bin\\gcc.exe  @CMakeFiles/BankSystem.dir/includes_C.rsp -g -std=gnu17 -o CMakeFiles\\BankSystem.dir\\src\\AidKit.c.obj -c E:\\file\\C\\group-assignment\\src\\AidKit.c",
+  "file": "E:/file/C/group-assignment/src/AidKit.c",
+  "output": "CMakeFiles/BankSystem.dir/src/AidKit.c.obj"
+},
+{
+  "directory": "E:/file/C/group-assignment/build",
+  "command": "D:\\mingw64\\bin\\gcc.exe  @CMakeFiles/BankSystem.dir/includes_C.rsp -g -std=gnu17 -o CMakeFiles\\BankSystem.dir\\src\\DataProcess.c.obj -c E:\\file\\C\\group-assignment\\src\\DataProcess.c",
+  "file": "E:/file/C/group-assignment/src/DataProcess.c",
+  "output": "CMakeFiles/BankSystem.dir/src/DataProcess.c.obj"
+},
+{
+  "directory": "E:/file/C/group-assignment/build",
+  "command": "D:\\mingw64\\bin\\gcc.exe  @CMakeFiles/BankSystem.dir/includes_C.rsp -g -std=gnu17 -o CMakeFiles\\BankSystem.dir\\src\\enter_face.c.obj -c E:\\file\\C\\group-assignment\\src\\enter_face.c",
+  "file": "E:/file/C/group-assignment/src/enter_face.c",
+  "output": "CMakeFiles/BankSystem.dir/src/enter_face.c.obj"
+},
+{
+  "directory": "E:/file/C/group-assignment/build",
+  "command": "D:\\mingw64\\bin\\gcc.exe  @CMakeFiles/BankSystem.dir/includes_C.rsp -g -std=gnu17 -o CMakeFiles\\BankSystem.dir\\src\\function.c.obj -c E:\\file\\C\\group-assignment\\src\\function.c",
+  "file": "E:/file/C/group-assignment/src/function.c",
+  "output": "CMakeFiles/BankSystem.dir/src/function.c.obj"
+},
+{
+  "directory": "E:/file/C/group-assignment/build",
+  "command": "D:\\mingw64\\bin\\gcc.exe  @CMakeFiles/BankSystem.dir/includes_C.rsp -g -std=gnu17 -o CMakeFiles\\BankSystem.dir\\src\\login.c.obj -c E:\\file\\C\\group-assignment\\src\\login.c",
+  "file": "E:/file/C/group-assignment/src/login.c",
+  "output": "CMakeFiles/BankSystem.dir/src/login.c.obj"
+},
+{
+  "directory": "E:/file/C/group-assignment/build",
+  "command": "D:\\mingw64\\bin\\gcc.exe  @CMakeFiles/BankSystem.dir/includes_C.rsp -g -std=gnu17 -o CMakeFiles\\BankSystem.dir\\src\\main.c.obj -c E:\\file\\C\\group-assignment\\src\\main.c",
+  "file": "E:/file/C/group-assignment/src/main.c",
+  "output": "CMakeFiles/BankSystem.dir/src/main.c.obj"
+}
+]
