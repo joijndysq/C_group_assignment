@@ -13,6 +13,9 @@ CMakeFiles/BankSystem.dir/src/main.c.obj: \
  D:/mingw64/x86_64-w64-mingw32/include/swprintf.inl \
  D:/mingw64/x86_64-w64-mingw32/include/sec_api/stdio_s.h \
  D:/mingw64/x86_64-w64-mingw32/include/_mingw_print_pop.h \
+ E:/file/C/group-assignment/inc/struct_user.h \
+ D:/mingw64/x86_64-w64-mingw32/include/string.h \
+ D:/mingw64/x86_64-w64-mingw32/include/sec_api/string_s.h \
  D:/mingw64/x86_64-w64-mingw32/include/windows.h \
  D:/mingw64/x86_64-w64-mingw32/include/sdkddkver.h \
  D:/mingw64/x86_64-w64-mingw32/include/excpt.h \
@@ -32,8 +35,6 @@ CMakeFiles/BankSystem.dir/src/main.c.obj: \
  D:/mingw64/x86_64-w64-mingw32/include/psdk_inc/intrin-impl.h \
  D:/mingw64/x86_64-w64-mingw32/include/basetsd.h \
  D:/mingw64/x86_64-w64-mingw32/include/guiddef.h \
- D:/mingw64/x86_64-w64-mingw32/include/string.h \
- D:/mingw64/x86_64-w64-mingw32/include/sec_api/string_s.h \
  D:/mingw64/lib/gcc/x86_64-w64-mingw32/8.1.0/include/x86intrin.h \
  D:/mingw64/lib/gcc/x86_64-w64-mingw32/8.1.0/include/ia32intrin.h \
  D:/mingw64/lib/gcc/x86_64-w64-mingw32/8.1.0/include/mmintrin.h \
@@ -231,7 +232,6 @@ CMakeFiles/BankSystem.dir/src/main.c.obj: \
  D:/mingw64/x86_64-w64-mingw32/include/winsvc.h \
  D:/mingw64/x86_64-w64-mingw32/include/mcx.h \
  D:/mingw64/x86_64-w64-mingw32/include/imm.h \
- E:/file/C/group-assignment/inc/struct_user.h \
  D:/mingw64/x86_64-w64-mingw32/include/time.h \
  D:/mingw64/x86_64-w64-mingw32/include/sys/timeb.h \
  D:/mingw64/x86_64-w64-mingw32/include/sec_api/sys/timeb_s.h \

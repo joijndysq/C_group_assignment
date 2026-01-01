@@ -1297,7 +1297,6 @@ CMakeFiles/BankSystem.dir/src/main.c.obj: E:/file/C/group-assignment/src/main.c 
   D:/mingw64/x86_64-w64-mingw32/include/ktmtypes.h \
   D:/mingw64/x86_64-w64-mingw32/include/libloaderapi.h \
   D:/mingw64/x86_64-w64-mingw32/include/limits.h \
-  D:/mingw64/x86_64-w64-mingw32/include/locale.h \
   D:/mingw64/x86_64-w64-mingw32/include/lzexpand.h \
   D:/mingw64/x86_64-w64-mingw32/include/malloc.h \
   D:/mingw64/x86_64-w64-mingw32/include/mcx.h \
@@ -1672,8 +1671,6 @@ E:/file/C/group-assignment/inc/function.h:
 D:/mingw64/x86_64-w64-mingw32/include/fibersapi.h:
 
 D:/mingw64/x86_64-w64-mingw32/include/fileapi.h:
-
-D:/mingw64/x86_64-w64-mingw32/include/locale.h:
 
 D:/mingw64/x86_64-w64-mingw32/include/fltwinerror.h:
 
