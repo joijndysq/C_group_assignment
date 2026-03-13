@@ -7,6 +7,7 @@
 #include"function.h"
 #include"DataProcess.h"
  
+su users[upNum];
 int N = 0;//全局变量存储实际用户数
 int n = -1;//用户登录后，结构体数组下标的值赋给n，用于查询等操作
 int target_id;//目标账号，用于查询转账,修改密码（只要是要用到遍历查找用户都用到它）

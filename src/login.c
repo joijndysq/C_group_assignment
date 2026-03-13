@@ -1,7 +1,6 @@
 #define _CRT_SECURE_NO_WARNINGS
 #pragma warning(disable:6031)
 #include <stdio.h>
-#include<windows.h>
 #include"AidKit.h"
 #include "struct_user.h"
 #define upNum 100
@@ -46,14 +45,14 @@ int manager_login()
 	if (m_login_status == 0)
 	{
 		printf("触发系统保护，系统关闭\n");
-		system("pause");
+        pause_screen();
 		return 0;
 	}
 	else
 	{
 		printf("登录成功,欢迎管理员\n");
-		system("pause");
-		system("cls");
+        pause_screen();
+        cls();
 	}
 	return m_login_status;
 }//管理员
@@ -95,7 +94,7 @@ int user_login() {
 
         if (users[n].status == 0) {
             printf("账号冻结中，联系管理员解决\n");
-            system("pause");
+            pause_screen();
             cls();
             return 0; // 返回0表示登录失败
         }
@@ -119,7 +118,7 @@ int user_login() {
                 if (i == attempts - 1) {
                     printf("检测到异常操作，账号冻结，请联系管理员解冻\n");
                     users[n].status = 0;
-                    system("pause");
+                    pause_screen();
                     return 0; // 返回0表示登录失败
                 }
             }
@@ -127,8 +126,8 @@ int user_login() {
 
         if (u_login_status == 1) {
             printf("登录成功!\n");
-            system("pause");
-            system("cls");
+            pause_screen();
+            cls();
             return u_login_status; // 返回1表示登录成功
         }
         else {

@@ -2,7 +2,6 @@
 // #pragma warning(disable:6031)
 // #pragma warning(disable:6385)
 #include <stdio.h>
-#include <windows.h>
 #include <string.h>
 #include <time.h>
 #include "AidKit.h"
@@ -66,7 +65,7 @@ void m_page_f()
 
 void ma_page_f()
 {
-	int opt=NULL;
+	int opt = 0;
 	while (manager_login != 0 && opt != 4)
 	{
 		opt = ma_page();
@@ -82,7 +81,7 @@ void ma_page_f()
 			m_change();
 			break;
 		case 4:
-			system("pause");
+			pause_screen();
 			break;
 		}
 		cls();
@@ -91,7 +90,7 @@ void ma_page_f()
 
 void user_page_f()
 {
-	int opt = NULL;
+	int opt = 0;
 	while (n != upNum+1 && opt != 5)
 	{
 		opt = user_page();
@@ -185,7 +184,7 @@ void u_query() //锟斤拷询锟斤拷锟斤拷锟矫伙拷锟斤拷
 	printf("锟斤拷锟�?%.2f\n", users[n].money);
 	if (users[n].status == 1) printf("状态锟斤拷锟斤拷锟斤拷\n");
 	else printf("状态锟斤拷锟斤拷锟斤拷锟斤拷\n");
-	system("pause");
+	pause_screen();
 }
 
 void m_query()  //锟斤拷询锟斤拷锟斤拷,锟斤拷锟斤拷员
@@ -220,7 +219,7 @@ void m_query()  //锟斤拷询锟斤拷锟斤拷,锟斤拷锟斤拷员
 	printf("锟斤拷锟诫：%d\n", users[sequence].password);
 	if (users[sequence].status == 1) printf("状态锟斤拷锟斤拷锟斤拷\n");
 	else printf("状态锟斤拷锟斤拷锟斤拷锟斤拷\n");
-	system("pause");
+	pause_screen();
 }
 
 void save() // 锟斤拷钱模锟斤拷
@@ -233,13 +232,13 @@ void save() // 锟斤拷钱模锟斤拷
 			// 锟斤拷锟斤拷锟斤拷锟侥诧拷锟斤拷锟斤拷锟街ｏ拷scanf锟结返锟截达拷锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷锟绞撅拷没锟斤拷锟斤拷锟斤拷锟斤拷锟�?
 			while (getchar() != '\n'); // 锟斤拷锟斤拷锟斤拷牖猴拷锟斤拷锟�?
 			printf("锟斤拷锟斤拷锟斤拷效锟斤拷锟斤拷锟斤拷锟斤拷一锟斤拷锟斤拷效锟侥斤拷睢n");
-			system("pause");
+			pause_screen();
 			continue;
 		}
 
 		if (MoneySave <= 0) {
 			printf("锟斤拷锟斤拷锟斤拷效锟斤拷锟斤拷锟斤拷锟斤拷一锟斤拷锟斤拷锟斤拷锟斤拷慕锟筋。\n");
-			system("pause");
+			pause_screen();
 
 		}
 		else {
@@ -250,7 +249,7 @@ void save() // 锟斤拷钱模锟斤拷
 	users[n].money += MoneySave;
 
 	printf("锟斤拷钱锟缴癸拷锟斤拷\n锟斤拷前锟斤拷锟轿拷锟�?%lf\n", users[n].money);
-	system("pause");
+	pause_screen();
 }
 
 //取钱模锟斤拷
@@ -262,7 +261,7 @@ void withdraw( )
 	if (MoneyD > users[n].money)
 	{
 		printf("锟斤拷畈伙拷悖低筹拷锟斤拷嘶锟斤拷霞锟斤拷锟斤拷锟絓n");
-		system("pause");
+		pause_screen();
 		return;
 	}
 	else
@@ -288,14 +287,14 @@ void withdraw( )
 		{
 			printf("锟斤拷獾斤拷斐ｏ拷锟斤拷撕锟斤拷远锟斤拷锟斤拷幔拷锟斤拷锟较碉拷锟斤拷锟皆憋拷锟�?");
 			users[n].status = 0;
-			system("pause");
+			pause_screen();
 			return;
 		}
 		else
 		{
 			users[n].money -= MoneyD;
 			printf("锟斤拷前锟斤拷锟斤拷锟�?%.2lf", users[n].money);
-			system("pause");
+			pause_screen();
 			return;
 		}
 	}
@@ -304,7 +303,7 @@ void withdraw( )
 void tran_moneys() { //转锟斤拷
 	double tran_money; //转锟剿的斤拷锟�?
 	printf("锟斤拷锟斤拷锟斤拷要转锟剿碉拷锟剿猴拷(锟斤拷锟斤拷锟剿伙拷锟斤拷锟斤拷");
-	scanf_s("%d", &target_id);
+	scanf("%d", &target_id);
 	printf("\n");
 	int n_target = sequence_check(target_id);//锟斤拷锟斤拷目锟斤拷锟剿伙拷锟铰憋拷
 	while (n_target==upNum+1)
@@ -317,21 +316,21 @@ void tran_moneys() { //转锟斤拷
 			switch (ch)
 			{
 			case 1://锟斤拷锟斤拷锟斤拷锟斤拷
-				scanf_s("%d", &target_id);
+				scanf("%d", &target_id);
 				break;
 			case 2://锟剿筹拷
-				system("pause");
+				pause_screen();
 				return;
 			}
 			n_target = sequence_check(target_id);
 		} while ( ch < 1 || ch>2);
 	}                     
 	printf("锟斤拷%d,锟矫伙拷锟斤拷锟斤拷%s转锟剿ｏ拷锟斤拷锟斤拷锟斤拷锟斤拷转锟剿斤拷睿篭n", target_id,users[n_target].username);
-	scanf_s("%lf", &tran_money);
+	scanf("%lf", &tran_money);
 	if (tran_money > users[n].money)
 	{
 		printf("锟斤拷畈伙拷悖低筹拷锟斤拷嘶锟斤拷霞锟斤拷锟斤拷锟絓n");
-		system("pause");
+		pause_screen();
 		return;
 	}
 	else
@@ -357,7 +356,7 @@ void tran_moneys() { //转锟斤拷
 		{
 			printf("锟斤拷獾斤拷斐ｏ拷锟斤拷撕锟斤拷远锟斤拷锟斤拷幔拷锟斤拷锟较碉拷锟斤拷锟皆憋拷舛砛n");
 			users[n].status = 0;
-			system("pause");
+			pause_screen();
 			return;
 		}
 		else
@@ -366,7 +365,7 @@ void tran_moneys() { //转锟斤拷
 			users[n_target].money += tran_money;
 			printf("转锟剿成癸拷锟斤拷\n");
 			printf("锟斤拷前锟斤拷锟斤拷锟�?%.2lf\n", users[n].money);
-			system("pause");	
+			pause_screen();	
 		}
 	}
 }
@@ -388,10 +387,10 @@ void freeze()
 			switch (ch)
 			{
 			case 1://锟斤拷锟斤拷锟斤拷锟斤拷
-				scanf_s("%d", &target_id);
+				scanf("%d", &target_id);
 				break;
 			case 2://锟剿筹拷
-				system("pause");
+				pause_screen();
 				return;
 			default:
 				break;
@@ -411,7 +410,7 @@ void freeze()
 			case 1:
 				users[n_target].status = 1;
 				printf("锟解冻锟缴癸拷锟斤拷\n");
-				system("pause");
+				pause_screen();
 				break;
 			case 2:
 				break;
@@ -432,7 +431,7 @@ void freeze()
 			case 1:
 				users[n_target].status = 0;
 				printf("锟斤拷锟斤拷晒锟斤拷锟絓n");
-				system("pause");
+				pause_screen();
 				break;
 			case 2:
 				break;
@@ -463,7 +462,7 @@ void change_password() {
 	if (pass_status == 0) {
 		printf("锟斤拷獾斤拷斐ｏ拷锟斤拷撕锟斤拷远锟斤拷锟斤拷幔拷锟斤拷锟较碉拷锟斤拷锟皆憋拷锟�?");
 		users[n].status = 0;
-		system("pause");
+		pause_screen();
 		return;
 	}
 	else {
@@ -478,11 +477,11 @@ void change_password() {
 		if (iPass1 == iPass2) {
 			users[n].password = iPass1;
 			printf("******锟睫改成癸拷******\n");
-			system("pause");
+			pause_screen();
 		}
 		else {
 			printf("锟斤拷锟斤拷锟斤拷锟诫不一锟斤拷\n");
-			system("pause");
+			pause_screen();
 		}
 	}
 }
@@ -501,10 +500,10 @@ void m_change()
 			switch (ch)
 			{
 			case 1://锟斤拷锟斤拷锟斤拷锟斤拷
-				scanf_s("%d", &target_id);
+				scanf("%d", &target_id);
 				break;
 			case 2://锟剿筹拷
-				system("pause");
+				pause_screen();
 				return;
 			default:
 				break;
@@ -528,14 +527,14 @@ void m_change()
 			printf("锟斤拷锟斤拷锟斤拷锟斤拷锟诫并锟斤拷锟矫伙拷确锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷锟斤拷一锟斤拷锟斤拷锟斤拷锟斤拷");
 			scanf("%d", &users[n_target].password);
 			printf("锟斤拷锟斤拷锟睫改成癸拷锟斤拷\n");
-			system("pause");
+			pause_screen();
 			break;
 		case 2://锟斤拷锟斤拷锟斤拷证锟斤拷
 			printf("===========================================\n");
 			printf("锟斤拷锟斤拷锟斤拷锟斤拷证锟脚诧拷锟斤拷锟矫伙拷确锟较猴拷锟斤拷锟斤拷锟揭伙拷锟斤拷锟斤拷锟斤拷锟�?");
 			scanf("%s", users[n_target].id_card);
 			printf("锟斤拷锟斤拷证锟斤拷锟睫改成癸拷锟斤拷\n");
-			system("pause");
+			pause_screen();
 			break;
 		case 3:break;
 		default: break;

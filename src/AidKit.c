@@ -3,14 +3,32 @@
 #pragma warning(disable:6385)
 
 #include <stdio.h>
+#ifdef _WIN32
 #include <windows.h>
+#else
+#include <unistd.h>
+#endif
 #include "struct_user.h"
 #define total_len 40
 extern int N;             //全局变量
 //清屏函数
 void cls()  
 {
+	#ifdef _WIN32
 	system("cls");
+	#else
+	system("clear");
+	#endif
+}
+
+void pause_screen()
+{
+	#ifdef _WIN32
+	system("pause");
+	#else
+	printf("按回车继续...");
+	while (getchar() != '\n');
+	#endif
 }
 
 // choice() 函数确保接收到的输入是有效的整数
@@ -59,7 +77,11 @@ void printff(char shape) {
 		}
 		printf("||");
 		fflush(stdout);
+		#ifdef _WIN32
 		Sleep(10);
+		#else
+		usleep(10 * 1000);
+		#endif
 	}
 	printf("\n");
 }
