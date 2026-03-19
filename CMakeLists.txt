@@ -106,7 +106,11 @@ if(BANKSYSTEM_BUILD_GUI)
     endif()
 
     if(SDL2_OK AND OPENGL_OK AND GLAD_OK)
-        set(GUI_SOURCES src/gui_main.c)
+        set(GUI_SOURCES
+            src/gui_main.c
+            src/DataProcess.c
+        )
+
         if(EXISTS "${NUKLEAR_BACKEND_SOURCE}")
             list(APPEND GUI_SOURCES "${NUKLEAR_BACKEND_SOURCE}")
         endif()
@@ -121,7 +125,15 @@ if(BANKSYSTEM_BUILD_GUI)
             ${SDL2_INCLUDE_DIRS}
         )
 
-        target_link_libraries(BankSystemGUI PRIVATE glad OpenGL::GL)
+        target_compile_definitions(BankSystemGUI PRIVATE
+            BANKSYSTEM_SOURCE_DIR="${CMAKE_SOURCE_DIR}"
+        )
+
+        target_link_libraries(BankSystemGUI PRIVATE glad OpenGL::GL SQLite::SQLite3)
+
+        if(UNIX AND NOT APPLE)
+            target_link_libraries(BankSystemGUI PRIVATE m)
+        endif()
 
         if(DEFINED SDL2_TARGET)
             target_link_libraries(BankSystemGUI PRIVATE ${SDL2_TARGET})
