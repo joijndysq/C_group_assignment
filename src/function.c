@@ -66,7 +66,7 @@ void m_page_f()
 void ma_page_f()
 {
 	int opt = 0;
-	while (manager_login != 0 && opt != 4)
+	while (opt != 4)
 	{
 		opt = ma_page();
 		switch (opt)

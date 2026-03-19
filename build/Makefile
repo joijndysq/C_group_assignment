@@ -129,6 +129,32 @@ BankSystem/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankSystem.dir/build.make CMakeFiles/BankSystem.dir/build
 .PHONY : BankSystem/fast
 
+#=============================================================================
+# Target rules for targets named glad
+
+# Build rule for target.
+glad: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 glad
+.PHONY : glad
+
+# fast build rule for target.
+glad/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/glad.dir/build.make CMakeFiles/glad.dir/build
+.PHONY : glad/fast
+
+#=============================================================================
+# Target rules for targets named BankSystemGUI
+
+# Build rule for target.
+BankSystemGUI: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 BankSystemGUI
+.PHONY : BankSystemGUI
+
+# fast build rule for target.
+BankSystemGUI/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankSystemGUI.dir/build.make CMakeFiles/BankSystemGUI.dir/build
+.PHONY : BankSystemGUI/fast
+
 src/AidKit.o: src/AidKit.c.o
 .PHONY : src/AidKit.o
 
@@ -225,6 +251,30 @@ src/function.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankSystem.dir/build.make CMakeFiles/BankSystem.dir/src/function.c.s
 .PHONY : src/function.c.s
 
+src/gui_main.o: src/gui_main.c.o
+.PHONY : src/gui_main.o
+
+# target to build an object file
+src/gui_main.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankSystemGUI.dir/build.make CMakeFiles/BankSystemGUI.dir/src/gui_main.c.o
+.PHONY : src/gui_main.c.o
+
+src/gui_main.i: src/gui_main.c.i
+.PHONY : src/gui_main.i
+
+# target to preprocess a source file
+src/gui_main.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankSystemGUI.dir/build.make CMakeFiles/BankSystemGUI.dir/src/gui_main.c.i
+.PHONY : src/gui_main.c.i
+
+src/gui_main.s: src/gui_main.c.s
+.PHONY : src/gui_main.s
+
+# target to generate assembly for a file
+src/gui_main.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankSystemGUI.dir/build.make CMakeFiles/BankSystemGUI.dir/src/gui_main.c.s
+.PHONY : src/gui_main.c.s
+
 src/login.o: src/login.c.o
 .PHONY : src/login.o
 
@@ -273,6 +323,30 @@ src/main.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankSystem.dir/build.make CMakeFiles/BankSystem.dir/src/main.c.s
 .PHONY : src/main.c.s
 
+third_party/glad/src/gl.o: third_party/glad/src/gl.c.o
+.PHONY : third_party/glad/src/gl.o
+
+# target to build an object file
+third_party/glad/src/gl.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/glad.dir/build.make CMakeFiles/glad.dir/third_party/glad/src/gl.c.o
+.PHONY : third_party/glad/src/gl.c.o
+
+third_party/glad/src/gl.i: third_party/glad/src/gl.c.i
+.PHONY : third_party/glad/src/gl.i
+
+# target to preprocess a source file
+third_party/glad/src/gl.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/glad.dir/build.make CMakeFiles/glad.dir/third_party/glad/src/gl.c.i
+.PHONY : third_party/glad/src/gl.c.i
+
+third_party/glad/src/gl.s: third_party/glad/src/gl.c.s
+.PHONY : third_party/glad/src/gl.s
+
+# target to generate assembly for a file
+third_party/glad/src/gl.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/glad.dir/build.make CMakeFiles/glad.dir/third_party/glad/src/gl.c.s
+.PHONY : third_party/glad/src/gl.c.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -282,6 +356,8 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... BankSystem"
+	@echo "... BankSystemGUI"
+	@echo "... glad"
 	@echo "... src/AidKit.o"
 	@echo "... src/AidKit.i"
 	@echo "... src/AidKit.s"
@@ -294,12 +370,18 @@ help:
 	@echo "... src/function.o"
 	@echo "... src/function.i"
 	@echo "... src/function.s"
+	@echo "... src/gui_main.o"
+	@echo "... src/gui_main.i"
+	@echo "... src/gui_main.s"
 	@echo "... src/login.o"
 	@echo "... src/login.i"
 	@echo "... src/login.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"
+	@echo "... third_party/glad/src/gl.o"
+	@echo "... third_party/glad/src/gl.i"
+	@echo "... third_party/glad/src/gl.s"
 .PHONY : help
 
 

@@ -31,7 +31,7 @@ int manager_login()
 		printf("=================================================\n");
 		printf("管理员账号：    管理员密码：                     \n");
         scanf("%d %d", &m_id, &m_password);
-		if (m_id == manager_id && manager_password == manager_password)
+        if (m_id == manager_id && m_password == manager_password)
 		{
 			m_login_status = 1;
 			break;

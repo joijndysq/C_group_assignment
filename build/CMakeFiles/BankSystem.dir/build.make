@@ -172,6 +172,7 @@ BankSystem: CMakeFiles/BankSystem.dir/src/function.c.o
 BankSystem: CMakeFiles/BankSystem.dir/src/login.c.o
 BankSystem: CMakeFiles/BankSystem.dir/src/main.c.o
 BankSystem: CMakeFiles/BankSystem.dir/build.make
+BankSystem: /usr/lib/x86_64-linux-gnu/libsqlite3.so
 BankSystem: CMakeFiles/BankSystem.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/media/lyric/data/file/C/group-assignment/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Linking C executable BankSystem"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/BankSystem.dir/link.txt --verbose=$(VERBOSE)

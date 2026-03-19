@@ -6,5 +6,5 @@ C_DEFINES =
 
 C_INCLUDES = -I/media/lyric/data/file/C/group-assignment/inc
 
-C_FLAGS = 
+C_FLAGS = -std=gnu17
 
