@@ -111,7 +111,7 @@ CMakeFiles/BankSystem.dir/clean:
 CMakeFiles/glad.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/glad.dir/build.make CMakeFiles/glad.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/glad.dir/build.make CMakeFiles/glad.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/lyric/data/file/C/group-assignment/build/CMakeFiles --progress-num=10,11 "Built target glad"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/lyric/data/file/C/group-assignment/build/CMakeFiles --progress-num=11,12 "Built target glad"
 .PHONY : CMakeFiles/glad.dir/all
 
 # Build rule for subdir invocation for target.
@@ -137,12 +137,12 @@ CMakeFiles/glad.dir/clean:
 CMakeFiles/BankSystemGUI.dir/all: CMakeFiles/glad.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankSystemGUI.dir/build.make CMakeFiles/BankSystemGUI.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankSystemGUI.dir/build.make CMakeFiles/BankSystemGUI.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/lyric/data/file/C/group-assignment/build/CMakeFiles --progress-num=8,9 "Built target BankSystemGUI"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/lyric/data/file/C/group-assignment/build/CMakeFiles --progress-num=8,9,10 "Built target BankSystemGUI"
 .PHONY : CMakeFiles/BankSystemGUI.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/BankSystemGUI.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /media/lyric/data/file/C/group-assignment/build/CMakeFiles 4
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/lyric/data/file/C/group-assignment/build/CMakeFiles 5
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/BankSystemGUI.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /media/lyric/data/file/C/group-assignment/build/CMakeFiles 0
 .PHONY : CMakeFiles/BankSystemGUI.dir/rule

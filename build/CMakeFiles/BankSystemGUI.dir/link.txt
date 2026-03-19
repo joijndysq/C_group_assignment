@@ -1,1 +1,1 @@
-/usr/bin/cc CMakeFiles/BankSystemGUI.dir/src/gui_main.c.o -o BankSystemGUI  libglad.a /usr/lib/x86_64-linux-gnu/libGL.so /usr/lib/x86_64-linux-gnu/libSDL2.so 
+/usr/bin/clang -g CMakeFiles/BankSystemGUI.dir/src/gui_main.c.o CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.o -o BankSystemGUI  libglad.a /usr/lib/x86_64-linux-gnu/libGL.so /usr/lib/x86_64-linux-gnu/libsqlite3.so -lm /usr/lib/x86_64-linux-gnu/libSDL2.so 

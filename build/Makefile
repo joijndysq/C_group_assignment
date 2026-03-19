@@ -185,6 +185,7 @@ src/DataProcess.o: src/DataProcess.c.o
 # target to build an object file
 src/DataProcess.c.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankSystem.dir/build.make CMakeFiles/BankSystem.dir/src/DataProcess.c.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankSystemGUI.dir/build.make CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.o
 .PHONY : src/DataProcess.c.o
 
 src/DataProcess.i: src/DataProcess.c.i
@@ -193,6 +194,7 @@ src/DataProcess.i: src/DataProcess.c.i
 # target to preprocess a source file
 src/DataProcess.c.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankSystem.dir/build.make CMakeFiles/BankSystem.dir/src/DataProcess.c.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankSystemGUI.dir/build.make CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.i
 .PHONY : src/DataProcess.c.i
 
 src/DataProcess.s: src/DataProcess.c.s
@@ -201,6 +203,7 @@ src/DataProcess.s: src/DataProcess.c.s
 # target to generate assembly for a file
 src/DataProcess.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankSystem.dir/build.make CMakeFiles/BankSystem.dir/src/DataProcess.c.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankSystemGUI.dir/build.make CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.s
 .PHONY : src/DataProcess.c.s
 
 src/enter_face.o: src/enter_face.c.o

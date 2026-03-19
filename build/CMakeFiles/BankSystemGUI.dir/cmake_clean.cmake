@@ -1,6 +1,8 @@
 file(REMOVE_RECURSE
   "BankSystemGUI"
   "BankSystemGUI.pdb"
+  "CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.o"
+  "CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.o.d"
   "CMakeFiles/BankSystemGUI.dir/src/gui_main.c.o"
   "CMakeFiles/BankSystemGUI.dir/src/gui_main.c.o.d"
 )

@@ -8,6 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/media/lyric/data/file/C/group-assignment/src/DataProcess.c" "CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.o" "gcc" "CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.o.d"
   "/media/lyric/data/file/C/group-assignment/src/gui_main.c" "CMakeFiles/BankSystemGUI.dir/src/gui_main.c.o" "gcc" "CMakeFiles/BankSystemGUI.dir/src/gui_main.c.o.d"
   )
 
