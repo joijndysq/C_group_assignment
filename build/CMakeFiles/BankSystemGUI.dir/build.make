@@ -73,29 +73,29 @@ CMakeFiles/BankSystemGUI.dir/src/gui_main.c.o: CMakeFiles/BankSystemGUI.dir/flag
 CMakeFiles/BankSystemGUI.dir/src/gui_main.c.o: ../src/gui_main.c
 CMakeFiles/BankSystemGUI.dir/src/gui_main.c.o: CMakeFiles/BankSystemGUI.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/media/lyric/data/file/C/group-assignment/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/BankSystemGUI.dir/src/gui_main.c.o"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/BankSystemGUI.dir/src/gui_main.c.o -MF CMakeFiles/BankSystemGUI.dir/src/gui_main.c.o.d -o CMakeFiles/BankSystemGUI.dir/src/gui_main.c.o -c /media/lyric/data/file/C/group-assignment/src/gui_main.c
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/BankSystemGUI.dir/src/gui_main.c.o -MF CMakeFiles/BankSystemGUI.dir/src/gui_main.c.o.d -o CMakeFiles/BankSystemGUI.dir/src/gui_main.c.o -c /media/lyric/data/file/C/group-assignment/src/gui_main.c
 
 CMakeFiles/BankSystemGUI.dir/src/gui_main.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/BankSystemGUI.dir/src/gui_main.c.i"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /media/lyric/data/file/C/group-assignment/src/gui_main.c > CMakeFiles/BankSystemGUI.dir/src/gui_main.c.i
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /media/lyric/data/file/C/group-assignment/src/gui_main.c > CMakeFiles/BankSystemGUI.dir/src/gui_main.c.i
 
 CMakeFiles/BankSystemGUI.dir/src/gui_main.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/BankSystemGUI.dir/src/gui_main.c.s"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /media/lyric/data/file/C/group-assignment/src/gui_main.c -o CMakeFiles/BankSystemGUI.dir/src/gui_main.c.s
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /media/lyric/data/file/C/group-assignment/src/gui_main.c -o CMakeFiles/BankSystemGUI.dir/src/gui_main.c.s
 
 CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.o: CMakeFiles/BankSystemGUI.dir/flags.make
 CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.o: ../src/DataProcess.c
 CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.o: CMakeFiles/BankSystemGUI.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/media/lyric/data/file/C/group-assignment/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.o"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.o -MF CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.o.d -o CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.o -c /media/lyric/data/file/C/group-assignment/src/DataProcess.c
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.o -MF CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.o.d -o CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.o -c /media/lyric/data/file/C/group-assignment/src/DataProcess.c
 
 CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.i"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /media/lyric/data/file/C/group-assignment/src/DataProcess.c > CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.i
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /media/lyric/data/file/C/group-assignment/src/DataProcess.c > CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.i
 
 CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.s"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /media/lyric/data/file/C/group-assignment/src/DataProcess.c -o CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.s
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /media/lyric/data/file/C/group-assignment/src/DataProcess.c -o CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.s
 
 # Object files for target BankSystemGUI
 BankSystemGUI_OBJECTS = \

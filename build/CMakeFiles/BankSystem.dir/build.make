@@ -73,85 +73,85 @@ CMakeFiles/BankSystem.dir/src/AidKit.c.o: CMakeFiles/BankSystem.dir/flags.make
 CMakeFiles/BankSystem.dir/src/AidKit.c.o: ../src/AidKit.c
 CMakeFiles/BankSystem.dir/src/AidKit.c.o: CMakeFiles/BankSystem.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/media/lyric/data/file/C/group-assignment/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/BankSystem.dir/src/AidKit.c.o"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/BankSystem.dir/src/AidKit.c.o -MF CMakeFiles/BankSystem.dir/src/AidKit.c.o.d -o CMakeFiles/BankSystem.dir/src/AidKit.c.o -c /media/lyric/data/file/C/group-assignment/src/AidKit.c
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/BankSystem.dir/src/AidKit.c.o -MF CMakeFiles/BankSystem.dir/src/AidKit.c.o.d -o CMakeFiles/BankSystem.dir/src/AidKit.c.o -c /media/lyric/data/file/C/group-assignment/src/AidKit.c
 
 CMakeFiles/BankSystem.dir/src/AidKit.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/BankSystem.dir/src/AidKit.c.i"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /media/lyric/data/file/C/group-assignment/src/AidKit.c > CMakeFiles/BankSystem.dir/src/AidKit.c.i
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /media/lyric/data/file/C/group-assignment/src/AidKit.c > CMakeFiles/BankSystem.dir/src/AidKit.c.i
 
 CMakeFiles/BankSystem.dir/src/AidKit.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/BankSystem.dir/src/AidKit.c.s"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /media/lyric/data/file/C/group-assignment/src/AidKit.c -o CMakeFiles/BankSystem.dir/src/AidKit.c.s
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /media/lyric/data/file/C/group-assignment/src/AidKit.c -o CMakeFiles/BankSystem.dir/src/AidKit.c.s
 
 CMakeFiles/BankSystem.dir/src/DataProcess.c.o: CMakeFiles/BankSystem.dir/flags.make
 CMakeFiles/BankSystem.dir/src/DataProcess.c.o: ../src/DataProcess.c
 CMakeFiles/BankSystem.dir/src/DataProcess.c.o: CMakeFiles/BankSystem.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/media/lyric/data/file/C/group-assignment/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/BankSystem.dir/src/DataProcess.c.o"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/BankSystem.dir/src/DataProcess.c.o -MF CMakeFiles/BankSystem.dir/src/DataProcess.c.o.d -o CMakeFiles/BankSystem.dir/src/DataProcess.c.o -c /media/lyric/data/file/C/group-assignment/src/DataProcess.c
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/BankSystem.dir/src/DataProcess.c.o -MF CMakeFiles/BankSystem.dir/src/DataProcess.c.o.d -o CMakeFiles/BankSystem.dir/src/DataProcess.c.o -c /media/lyric/data/file/C/group-assignment/src/DataProcess.c
 
 CMakeFiles/BankSystem.dir/src/DataProcess.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/BankSystem.dir/src/DataProcess.c.i"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /media/lyric/data/file/C/group-assignment/src/DataProcess.c > CMakeFiles/BankSystem.dir/src/DataProcess.c.i
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /media/lyric/data/file/C/group-assignment/src/DataProcess.c > CMakeFiles/BankSystem.dir/src/DataProcess.c.i
 
 CMakeFiles/BankSystem.dir/src/DataProcess.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/BankSystem.dir/src/DataProcess.c.s"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /media/lyric/data/file/C/group-assignment/src/DataProcess.c -o CMakeFiles/BankSystem.dir/src/DataProcess.c.s
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /media/lyric/data/file/C/group-assignment/src/DataProcess.c -o CMakeFiles/BankSystem.dir/src/DataProcess.c.s
 
 CMakeFiles/BankSystem.dir/src/enter_face.c.o: CMakeFiles/BankSystem.dir/flags.make
 CMakeFiles/BankSystem.dir/src/enter_face.c.o: ../src/enter_face.c
 CMakeFiles/BankSystem.dir/src/enter_face.c.o: CMakeFiles/BankSystem.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/media/lyric/data/file/C/group-assignment/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/BankSystem.dir/src/enter_face.c.o"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/BankSystem.dir/src/enter_face.c.o -MF CMakeFiles/BankSystem.dir/src/enter_face.c.o.d -o CMakeFiles/BankSystem.dir/src/enter_face.c.o -c /media/lyric/data/file/C/group-assignment/src/enter_face.c
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/BankSystem.dir/src/enter_face.c.o -MF CMakeFiles/BankSystem.dir/src/enter_face.c.o.d -o CMakeFiles/BankSystem.dir/src/enter_face.c.o -c /media/lyric/data/file/C/group-assignment/src/enter_face.c
 
 CMakeFiles/BankSystem.dir/src/enter_face.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/BankSystem.dir/src/enter_face.c.i"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /media/lyric/data/file/C/group-assignment/src/enter_face.c > CMakeFiles/BankSystem.dir/src/enter_face.c.i
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /media/lyric/data/file/C/group-assignment/src/enter_face.c > CMakeFiles/BankSystem.dir/src/enter_face.c.i
 
 CMakeFiles/BankSystem.dir/src/enter_face.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/BankSystem.dir/src/enter_face.c.s"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /media/lyric/data/file/C/group-assignment/src/enter_face.c -o CMakeFiles/BankSystem.dir/src/enter_face.c.s
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /media/lyric/data/file/C/group-assignment/src/enter_face.c -o CMakeFiles/BankSystem.dir/src/enter_face.c.s
 
 CMakeFiles/BankSystem.dir/src/function.c.o: CMakeFiles/BankSystem.dir/flags.make
 CMakeFiles/BankSystem.dir/src/function.c.o: ../src/function.c
 CMakeFiles/BankSystem.dir/src/function.c.o: CMakeFiles/BankSystem.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/media/lyric/data/file/C/group-assignment/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/BankSystem.dir/src/function.c.o"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/BankSystem.dir/src/function.c.o -MF CMakeFiles/BankSystem.dir/src/function.c.o.d -o CMakeFiles/BankSystem.dir/src/function.c.o -c /media/lyric/data/file/C/group-assignment/src/function.c
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/BankSystem.dir/src/function.c.o -MF CMakeFiles/BankSystem.dir/src/function.c.o.d -o CMakeFiles/BankSystem.dir/src/function.c.o -c /media/lyric/data/file/C/group-assignment/src/function.c
 
 CMakeFiles/BankSystem.dir/src/function.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/BankSystem.dir/src/function.c.i"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /media/lyric/data/file/C/group-assignment/src/function.c > CMakeFiles/BankSystem.dir/src/function.c.i
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /media/lyric/data/file/C/group-assignment/src/function.c > CMakeFiles/BankSystem.dir/src/function.c.i
 
 CMakeFiles/BankSystem.dir/src/function.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/BankSystem.dir/src/function.c.s"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /media/lyric/data/file/C/group-assignment/src/function.c -o CMakeFiles/BankSystem.dir/src/function.c.s
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /media/lyric/data/file/C/group-assignment/src/function.c -o CMakeFiles/BankSystem.dir/src/function.c.s
 
 CMakeFiles/BankSystem.dir/src/login.c.o: CMakeFiles/BankSystem.dir/flags.make
 CMakeFiles/BankSystem.dir/src/login.c.o: ../src/login.c
 CMakeFiles/BankSystem.dir/src/login.c.o: CMakeFiles/BankSystem.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/media/lyric/data/file/C/group-assignment/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/BankSystem.dir/src/login.c.o"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/BankSystem.dir/src/login.c.o -MF CMakeFiles/BankSystem.dir/src/login.c.o.d -o CMakeFiles/BankSystem.dir/src/login.c.o -c /media/lyric/data/file/C/group-assignment/src/login.c
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/BankSystem.dir/src/login.c.o -MF CMakeFiles/BankSystem.dir/src/login.c.o.d -o CMakeFiles/BankSystem.dir/src/login.c.o -c /media/lyric/data/file/C/group-assignment/src/login.c
 
 CMakeFiles/BankSystem.dir/src/login.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/BankSystem.dir/src/login.c.i"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /media/lyric/data/file/C/group-assignment/src/login.c > CMakeFiles/BankSystem.dir/src/login.c.i
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /media/lyric/data/file/C/group-assignment/src/login.c > CMakeFiles/BankSystem.dir/src/login.c.i
 
 CMakeFiles/BankSystem.dir/src/login.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/BankSystem.dir/src/login.c.s"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /media/lyric/data/file/C/group-assignment/src/login.c -o CMakeFiles/BankSystem.dir/src/login.c.s
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /media/lyric/data/file/C/group-assignment/src/login.c -o CMakeFiles/BankSystem.dir/src/login.c.s
 
 CMakeFiles/BankSystem.dir/src/main.c.o: CMakeFiles/BankSystem.dir/flags.make
 CMakeFiles/BankSystem.dir/src/main.c.o: ../src/main.c
 CMakeFiles/BankSystem.dir/src/main.c.o: CMakeFiles/BankSystem.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/media/lyric/data/file/C/group-assignment/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object CMakeFiles/BankSystem.dir/src/main.c.o"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/BankSystem.dir/src/main.c.o -MF CMakeFiles/BankSystem.dir/src/main.c.o.d -o CMakeFiles/BankSystem.dir/src/main.c.o -c /media/lyric/data/file/C/group-assignment/src/main.c
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/BankSystem.dir/src/main.c.o -MF CMakeFiles/BankSystem.dir/src/main.c.o.d -o CMakeFiles/BankSystem.dir/src/main.c.o -c /media/lyric/data/file/C/group-assignment/src/main.c
 
 CMakeFiles/BankSystem.dir/src/main.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/BankSystem.dir/src/main.c.i"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /media/lyric/data/file/C/group-assignment/src/main.c > CMakeFiles/BankSystem.dir/src/main.c.i
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /media/lyric/data/file/C/group-assignment/src/main.c > CMakeFiles/BankSystem.dir/src/main.c.i
 
 CMakeFiles/BankSystem.dir/src/main.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/BankSystem.dir/src/main.c.s"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /media/lyric/data/file/C/group-assignment/src/main.c -o CMakeFiles/BankSystem.dir/src/main.c.s
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /media/lyric/data/file/C/group-assignment/src/main.c -o CMakeFiles/BankSystem.dir/src/main.c.s
 
 # Object files for target BankSystem
 BankSystem_OBJECTS = \

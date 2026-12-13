@@ -17,6 +17,12 @@
 //Build SDL2 + OpenGL GUI target
 BANKSYSTEM_BUILD_GUI:BOOL=ON
 
+//Path to a program.
+BANKSYSTEM_GCC:FILEPATH=/usr/bin/gcc
+
+//Path to a program.
+BANKSYSTEM_GXX:FILEPATH=/usr/bin/g++
+
 //Value Computed by CMake
 BankSystem_BINARY_DIR:STATIC=/media/lyric/data/file/C/group-assignment/build
 
@@ -38,17 +44,19 @@ CMAKE_BUILD_TYPE:STRING=Debug
 //Enable/Disable color output during build.
 CMAKE_COLOR_MAKEFILE:BOOL=ON
 
-//No help, variable specified on the command line.
-CMAKE_CXX_COMPILER:FILEPATH=/usr/bin/clang++
+//C++ compiler
+CMAKE_CXX_COMPILER:FILEPATH=/usr/bin/g++
 
-//No help, variable specified on the command line.
-CMAKE_C_COMPILER:FILEPATH=/usr/bin/clang
+//C compiler
+CMAKE_C_COMPILER:FILEPATH=/usr/bin/gcc
 
-//LLVM archiver
-CMAKE_C_COMPILER_AR:FILEPATH=/usr/bin/llvm-ar-14
+//A wrapper around 'ar' adding the appropriate '--plugin' option
+// for the GCC compiler
+CMAKE_C_COMPILER_AR:FILEPATH=/usr/bin/gcc-ar-11
 
-//Generate index for LLVM archive
-CMAKE_C_COMPILER_RANLIB:FILEPATH=/usr/bin/llvm-ranlib-14
+//A wrapper around 'ranlib' adding the appropriate '--plugin' option
+// for the GCC compiler
+CMAKE_C_COMPILER_RANLIB:FILEPATH=/usr/bin/gcc-ranlib-11
 
 //Flags used by the C compiler during all build types.
 CMAKE_C_FLAGS:STRING=

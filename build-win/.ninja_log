@@ -1,0 +1,13 @@
+# ninja log v7
+29	193	8187055268649750	CMakeFiles/BankSystem.dir/src/DataProcess.c.obj	85ed0ed7ecfbb4b1
+43	208	8187055268782826	CMakeFiles/BankSystem.dir/src/enter_face.c.obj	f11af981c328dc96
+69	228	8187055269041452	CMakeFiles/BankSystem.dir/src/login.c.obj	b2265e2d35937059
+55	233	8187055268910704	CMakeFiles/BankSystem.dir/src/function.c.obj	2e42af2d992b9547
+84	234	8187055269199336	CMakeFiles/BankSystem.dir/src/main.c.obj	4ed7339b635e704
+118	262	8187055269532426	CMakeFiles/BankSystemGUI.dir/src/DataProcess.c.obj	612191eb249c9d17
+4	487	8187055268393598	CMakeFiles/glad.dir/third_party/glad/src/gl.c.obj	bacbc7db0e08e257
+17	561	8187055268519001	CMakeFiles/BankSystem.dir/src/AidKit.c.obj	899c805310f28944
+487	649	8187055273225550	libglad.a	72689896f2414a0d
+562	705	8187055273979667	BankSystem.exe	32be19cf4b1168e9
+98	1569	8187055269382547	CMakeFiles/BankSystemGUI.dir/src/gui_main.c.obj	3c452919f19cb3f2
+1569	1928	8187055284044426	BankSystemGUI.exe	ea8e02c5bbb959a3

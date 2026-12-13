@@ -1,11 +1,11 @@
 {
     "configurations": [
       {
-        "name": "Win64",
+        "name": "linux",
         "includePath": ["${workspaceFolder}/**"],
         "defines": ["_DEBUG", "UNICODE", "_UNICODE"],
         "windowsSdkVersion": "10.0.18362.0",
-        "compilerPath": "D:/mingw64/bin/gcc.exe",
+        "compilerPath": "/usr/bin/clang",
         "cStandard": "c17",
         "cppStandard": "c++17",
         "intelliSenseMode": "gcc-x64"

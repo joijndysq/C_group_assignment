@@ -749,8 +749,10 @@ static int init_sdl_gl(SDL_Window** out_window, SDL_GLContext* out_context)
     return 1;
 }
 
-int main(void)
+int main(int argc, char *argv[])
 {
+    (void)argc;
+    (void)argv;
     SDL_Window* window = NULL;
     SDL_GLContext context = NULL;
     struct nk_context* nk_ctx;

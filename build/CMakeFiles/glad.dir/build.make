@@ -73,15 +73,15 @@ CMakeFiles/glad.dir/third_party/glad/src/gl.c.o: CMakeFiles/glad.dir/flags.make
 CMakeFiles/glad.dir/third_party/glad/src/gl.c.o: ../third_party/glad/src/gl.c
 CMakeFiles/glad.dir/third_party/glad/src/gl.c.o: CMakeFiles/glad.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/media/lyric/data/file/C/group-assignment/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building C object CMakeFiles/glad.dir/third_party/glad/src/gl.c.o"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/glad.dir/third_party/glad/src/gl.c.o -MF CMakeFiles/glad.dir/third_party/glad/src/gl.c.o.d -o CMakeFiles/glad.dir/third_party/glad/src/gl.c.o -c /media/lyric/data/file/C/group-assignment/third_party/glad/src/gl.c
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/glad.dir/third_party/glad/src/gl.c.o -MF CMakeFiles/glad.dir/third_party/glad/src/gl.c.o.d -o CMakeFiles/glad.dir/third_party/glad/src/gl.c.o -c /media/lyric/data/file/C/group-assignment/third_party/glad/src/gl.c
 
 CMakeFiles/glad.dir/third_party/glad/src/gl.c.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/glad.dir/third_party/glad/src/gl.c.i"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /media/lyric/data/file/C/group-assignment/third_party/glad/src/gl.c > CMakeFiles/glad.dir/third_party/glad/src/gl.c.i
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /media/lyric/data/file/C/group-assignment/third_party/glad/src/gl.c > CMakeFiles/glad.dir/third_party/glad/src/gl.c.i
 
 CMakeFiles/glad.dir/third_party/glad/src/gl.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/glad.dir/third_party/glad/src/gl.c.s"
-	/usr/bin/clang $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /media/lyric/data/file/C/group-assignment/third_party/glad/src/gl.c -o CMakeFiles/glad.dir/third_party/glad/src/gl.c.s
+	/usr/bin/gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /media/lyric/data/file/C/group-assignment/third_party/glad/src/gl.c -o CMakeFiles/glad.dir/third_party/glad/src/gl.c.s
 
 # Object files for target glad
 glad_OBJECTS = \
