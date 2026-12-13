@@ -1,5 +1,3 @@
 /media/lyric/data/file/C/group-assignment/build/CMakeFiles/BankSystem.dir
-/media/lyric/data/file/C/group-assignment/build/CMakeFiles/glad.dir
-/media/lyric/data/file/C/group-assignment/build/CMakeFiles/BankSystemGUI.dir
 /media/lyric/data/file/C/group-assignment/build/CMakeFiles/edit_cache.dir
 /media/lyric/data/file/C/group-assignment/build/CMakeFiles/rebuild_cache.dir

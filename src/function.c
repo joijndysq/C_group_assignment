@@ -1,14 +1,14 @@
-// #define _CRT_SECURE_NO_WARNINGS
-// #pragma warning(disable:6031)
-// #pragma warning(disable:6385)
+#define _CRT_SECURE_NO_WARNINGS
+#pragma warning(disable:6031)
+#pragma warning(disable:6385)
 #include <stdio.h>
 #include <string.h>
 #include <time.h>
-#include "AidKit.h"
+#include"AidKit.h"
 #include "struct_user.h"
-#include "login.h"
-#include "enter_face.h"
-#include "DataProcess.h"
+#include"login.h"
+#include"enter_face.h"
+#include"DataProcess.h"
 
 extern int N;
 extern int n;
