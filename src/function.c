@@ -2,8 +2,7 @@
 #pragma warning(disable:6031)
 #pragma warning(disable:6385)
 #include <stdio.h>
-#include<windows.h>
-#include<string.h>
+#include <string.h>
 #include <time.h>
 #include"AidKit.h"
 #include "struct_user.h"
@@ -66,8 +65,8 @@ void m_page_f()
 
 void ma_page_f()
 {
-	int opt=NULL;
-	while (manager_login != 0 && opt != 4)
+	int opt = 0;
+	while (opt != 4)
 	{
 		opt = ma_page();
 		switch (opt)
@@ -91,7 +90,7 @@ void ma_page_f()
 
 void user_page_f()
 {
-	int opt = NULL;
+	int opt = 0;
 	while (n != upNum+1 && opt != 5)
 	{
 		opt = user_page();
@@ -304,7 +303,7 @@ void withdraw( )
 void tran_moneys() { //转账
 	double tran_money; //转账的金额
 	printf("请输入要转账的账号(本行账户）：");
-	scanf_s("%d", &target_id);
+	scanf("%d", &target_id);
 	printf("\n");
 	int n_target = sequence_check(target_id);//设置目标账户下标
 	while (n_target==upNum+1)
@@ -317,7 +316,7 @@ void tran_moneys() { //转账
 			switch (ch)
 			{
 			case 1://重新输入
-				scanf_s("%d", &target_id);
+				scanf("%d", &target_id);
 				break;
 			case 2://退出
 				system("pause");
@@ -327,7 +326,7 @@ void tran_moneys() { //转账
 		} while ( ch < 1 || ch>2);
 	}                     
 	printf("给%d,用户名：%s转账！！请输入转账金额：\n", target_id,users[n_target].username);
-	scanf_s("%lf", &tran_money);
+	scanf("%lf", &tran_money);
 	if (tran_money > users[n].money)
 	{
 		printf("余额不足，系统将退回上级界面\n");
@@ -388,7 +387,7 @@ void freeze()
 			switch (ch)
 			{
 			case 1://重新输入
-				scanf_s("%d", &target_id);
+				scanf("%d", &target_id);
 				break;
 			case 2://退出
 				system("pause");
@@ -501,7 +500,7 @@ void m_change()
 			switch (ch)
 			{
 			case 1://重新输入
-				scanf_s("%d", &target_id);
+				scanf("%d", &target_id);
 				break;
 			case 2://退出
 				system("pause");

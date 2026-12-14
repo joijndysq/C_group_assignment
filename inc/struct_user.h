@@ -2,7 +2,6 @@
 #define __STRUCT_USER_H
 
 #include <string.h>
-#include <windows.h>
 #include <stdlib.h>
 #include <time.h>
 #define upNum 100
@@ -22,6 +21,6 @@ typedef struct user
 	int status;                         //账户状态，0为冻结，1为正常
 }su;  //将struct user命名为su
 
-su users[upNum];                          //设置用户数
+extern su users[upNum];                          //设置用户数
 
 #endif

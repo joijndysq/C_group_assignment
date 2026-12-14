@@ -1,0 +1,5 @@
+E:/file/C/group-assignment/build-win/CMakeFiles/BankSystem.dir
+E:/file/C/group-assignment/build-win/CMakeFiles/glad.dir
+E:/file/C/group-assignment/build-win/CMakeFiles/BankSystemGUI.dir
+E:/file/C/group-assignment/build-win/CMakeFiles/edit_cache.dir
+E:/file/C/group-assignment/build-win/CMakeFiles/rebuild_cache.dir

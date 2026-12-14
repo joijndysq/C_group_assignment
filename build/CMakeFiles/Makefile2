@@ -64,6 +64,8 @@ CMAKE_BINARY_DIR = /media/lyric/data/file/C/group-assignment/build
 
 # The main recursive "all" target.
 all: CMakeFiles/BankSystem.dir/all
+all: CMakeFiles/glad.dir/all
+all: CMakeFiles/BankSystemGUI.dir/all
 .PHONY : all
 
 # The main recursive "preinstall" target.
@@ -72,6 +74,8 @@ preinstall:
 
 # The main recursive "clean" target.
 clean: CMakeFiles/BankSystem.dir/clean
+clean: CMakeFiles/glad.dir/clean
+clean: CMakeFiles/BankSystemGUI.dir/clean
 .PHONY : clean
 
 #=============================================================================
@@ -99,6 +103,58 @@ BankSystem: CMakeFiles/BankSystem.dir/rule
 CMakeFiles/BankSystem.dir/clean:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankSystem.dir/build.make CMakeFiles/BankSystem.dir/clean
 .PHONY : CMakeFiles/BankSystem.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/glad.dir
+
+# All Build rule for target.
+CMakeFiles/glad.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/glad.dir/build.make CMakeFiles/glad.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/glad.dir/build.make CMakeFiles/glad.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/lyric/data/file/C/group-assignment/build/CMakeFiles --progress-num=11,12 "Built target glad"
+.PHONY : CMakeFiles/glad.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/glad.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/lyric/data/file/C/group-assignment/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/glad.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/lyric/data/file/C/group-assignment/build/CMakeFiles 0
+.PHONY : CMakeFiles/glad.dir/rule
+
+# Convenience name for target.
+glad: CMakeFiles/glad.dir/rule
+.PHONY : glad
+
+# clean rule for target.
+CMakeFiles/glad.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/glad.dir/build.make CMakeFiles/glad.dir/clean
+.PHONY : CMakeFiles/glad.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/BankSystemGUI.dir
+
+# All Build rule for target.
+CMakeFiles/BankSystemGUI.dir/all: CMakeFiles/glad.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankSystemGUI.dir/build.make CMakeFiles/BankSystemGUI.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankSystemGUI.dir/build.make CMakeFiles/BankSystemGUI.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/media/lyric/data/file/C/group-assignment/build/CMakeFiles --progress-num=8,9,10 "Built target BankSystemGUI"
+.PHONY : CMakeFiles/BankSystemGUI.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/BankSystemGUI.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/lyric/data/file/C/group-assignment/build/CMakeFiles 5
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/BankSystemGUI.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /media/lyric/data/file/C/group-assignment/build/CMakeFiles 0
+.PHONY : CMakeFiles/BankSystemGUI.dir/rule
+
+# Convenience name for target.
+BankSystemGUI: CMakeFiles/BankSystemGUI.dir/rule
+.PHONY : BankSystemGUI
+
+# clean rule for target.
+CMakeFiles/BankSystemGUI.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/BankSystemGUI.dir/build.make CMakeFiles/BankSystemGUI.dir/clean
+.PHONY : CMakeFiles/BankSystemGUI.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.
